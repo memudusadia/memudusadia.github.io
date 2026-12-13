@@ -3483,11 +3483,15 @@ body:not(.dark) #research .research-focus .f-neuro {
   color: var(--ink);
 }
 
-@media (max-width: 650px) {
-  .paper-list {
-    margin-bottom: 0;
-  }
+#research .paper-list {
+  margin-bottom: 0;
+}
 
+#research {
+  padding-bottom: 56px;
+}
+
+@media (max-width: 650px) {
   #research {
     padding-bottom: 40px;
   }
