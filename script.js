@@ -558,6 +558,7 @@ langToggle.addEventListener("click", () => { currentLang = currentLang === "en" 
   const mq = window.matchMedia("(max-width: 900px), (hover: none)");
   const cards = [...document.querySelectorAll("#skills .skill-card")];
   cards.forEach((card) => {
+    card.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") stopHint(); });
     card.addEventListener("click", () => {
       if (!mq.matches) return;
       const wasOpen = card.classList.contains("open");

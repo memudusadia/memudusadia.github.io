@@ -3224,13 +3224,13 @@ body:not(.dark) .research-links .doi-link {
     display: none !important;
   }
 
-  .skills-track.hinting .skill-card:first-child .skill-reveal {
+  .skills-track.hinting .skill-card:first-child:not(.open):not(:hover) .skill-reveal {
     transition: max-height 1.4s ease, opacity 1.4s ease, margin 1.4s ease;
     -webkit-mask-image: linear-gradient(#000 30%, transparent);
     mask-image: linear-gradient(#000 30%, transparent);
   }
 
-  .skills-track.hinting .skill-card.peek:not(.open) .skill-reveal {
+  .skills-track.hinting .skill-card.peek:not(.open):not(:hover) .skill-reveal {
     max-height: 64px !important;
     opacity: .8 !important;
     margin-top: 16px !important;
@@ -3488,11 +3488,11 @@ body:not(.dark) #research .research-focus .f-neuro {
 }
 
 #research {
-  padding-bottom: 56px;
+  padding-bottom: 80px;
 }
 
 @media (max-width: 650px) {
   #research {
-    padding-bottom: 40px;
+    padding-bottom: 56px;
   }
 }
