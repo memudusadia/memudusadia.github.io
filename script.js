@@ -11,7 +11,8 @@ function track(name) {
 $$("[data-event]").forEach(el => el.addEventListener("click", () => track(el.dataset.event)));
 
 const themeToggle = $("#themeToggle");
-if (localStorage.getItem("portfolioTheme") === "dark") document.body.classList.add("dark");
+/* dark by default; light only if the visitor chose it */
+document.body.classList.toggle("dark", localStorage.getItem("portfolioTheme") !== "light");
 function updateTheme() { themeToggle.textContent = document.body.classList.contains("dark") ? "☾" : "☼" }
 updateTheme();
 themeToggle.addEventListener("click", () => { document.body.classList.toggle("dark"); localStorage.setItem("portfolioTheme", document.body.classList.contains("dark") ? "dark" : "light"); updateTheme() });
