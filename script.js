@@ -41,7 +41,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let stackTicking = false;
 function updateStack() {
   stackTicking = false;
-  if (reduceMotion.matches || window.innerWidth <= 650) return;
+  if (reduceMotion.matches) return;
   stackItems.forEach((item, i) => {
     const next = stackItems[i + 1];
     const card = item.firstElementChild;
@@ -57,8 +57,19 @@ function updateStack() {
 window.addEventListener("scroll", () => {
   if (!stackTicking) { stackTicking = true; requestAnimationFrame(updateStack); }
 }, { passive: true });
-window.addEventListener("resize", updateStack);
-updateStack();
+// a card taller than the screen scrolls until its bottom is visible, then sticks
+function setStackTops() {
+  stackItems.forEach((item) => {
+    item.style.top = "";
+    const top = parseFloat(getComputedStyle(item).top) || 0;
+    const room = window.innerHeight - 16;
+    if (top + item.offsetHeight > room) item.style.top = room - item.offsetHeight + "px";
+  });
+  updateStack();
+}
+window.addEventListener("resize", setStackTops);
+window.addEventListener("load", setStackTops);
+setStackTops();
 
 /* ===== EVENT CANVAS (Publications) =====
    Red (ON) and blue (OFF) event points are born in one bright core and disperse outward,
@@ -488,7 +499,7 @@ function applyLang(lang) {
 }
 let currentLang = localStorage.getItem("portfolioLang") === "fr" ? "fr" : "en";
 applyLang(currentLang);
-langToggle.addEventListener("click", () => { currentLang = currentLang === "en" ? "fr" : "en"; applyLang(currentLang); track("lang_" + currentLang) });
+langToggle.addEventListener("click", () => { currentLang = currentLang === "en" ? "fr" : "en"; applyLang(currentLang); setStackTops(); track("lang_" + currentLang) });
 
 /* Work experience: scroll-linked entrance. Each card's progress (0 → 1) follows its
    position in the viewport, so it slides in when scrolling down and back out when scrolling up. */
@@ -552,8 +563,22 @@ langToggle.addEventListener("click", () => { currentLang = currentLang === "en" 
       const wasOpen = card.classList.contains("open");
       cards.forEach((c) => c.classList.remove("open"));
       if (!wasOpen) card.classList.add("open");
+      stopHint();
     });
   });
+
+  // until the first tap, the first card keeps half-opening to show it can be opened
+  const track = document.querySelector("#skills .skills-track"), first = cards[0];
+  let timer = null;
+  const stopHint = () => { clearInterval(timer); timer = null; track.classList.remove("hinting"); first.classList.remove("peek"); };
+  if (!first || !mq.matches || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  track.classList.add("hinting");
+  const io = new IntersectionObserver(([e]) => {
+    if (!track.classList.contains("hinting")) return io.disconnect();
+    if (e.isIntersecting && !timer) timer = setInterval(() => first.classList.toggle("peek"), 1800);
+    else if (!e.isIntersecting) { clearInterval(timer); timer = null; first.classList.remove("peek"); }
+  });
+  io.observe(track);
 })();
 
 /* project demo videos: load only when near the screen, play while visible */

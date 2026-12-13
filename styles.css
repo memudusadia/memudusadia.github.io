@@ -1128,13 +1128,8 @@ body.dark .paper:hover .paper-title a {
 
 @media (max-width: 650px) {
   .stack-item {
-    position: relative;
-    top: 0;
-    margin-bottom: 22px;
-  }
-
-  .stack-card {
-    transform: none;
+    top: calc(88px + var(--i, 0) * 12px);
+    margin-bottom: 28px;
   }
 
   .stack-head,
@@ -3072,7 +3067,7 @@ body.dark #home .intro .hl {
   }
 
   #contact .contact-copy .contact-header {
-    margin-top: 80px;
+    margin-top: 28px;
   }
 
   .contact-section .contact-form {
@@ -3227,6 +3222,18 @@ body:not(.dark) .research-links .doi-link {
 
   .skills-track .skill-card .skill-preview {
     display: none !important;
+  }
+
+  .skills-track.hinting .skill-card:first-child .skill-reveal {
+    transition: max-height 1.4s ease, opacity 1.4s ease, margin 1.4s ease;
+    -webkit-mask-image: linear-gradient(#000 30%, transparent);
+    mask-image: linear-gradient(#000 30%, transparent);
+  }
+
+  .skills-track.hinting .skill-card.peek:not(.open) .skill-reveal {
+    max-height: 64px !important;
+    opacity: .8 !important;
+    margin-top: 16px !important;
   }
 
   .skill-tags {
@@ -3474,4 +3481,14 @@ body:not(.dark) #research .research-focus .f-neuro {
   background: var(--chip);
   font-weight: 500;
   color: var(--ink);
+}
+
+@media (max-width: 650px) {
+  .paper-list {
+    margin-bottom: 0;
+  }
+
+  #research {
+    padding-bottom: 40px;
+  }
 }
