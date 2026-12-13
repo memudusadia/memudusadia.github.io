@@ -1,0 +1,19 @@
+# Only the files the live site needs are published.
+# Private: CV PDFs, resume.html, admin/, unused photos, notes.
+/*
+!/.gitignore
+!/index.html
+!/styles.css
+!/script.js
+!/assets/
+/assets/*
+!/assets/favicon2.png
+!/assets/portrait-bw.jpg
+!/assets/og-card.jpg
+!/assets/img/
+/assets/img/brain.png
+!/assets/logos/
+!/assets/projects_gifs/
+!/.nojekyll
+/assets/projects_gifs/face_mask.gif
+/assets/projects_gifs/attendance.gif

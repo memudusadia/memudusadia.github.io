@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Memudu Sadia, data scientist and computer vision engineer. Research on event cameras, spiking neural networks and neuromorphic AI for energy-efficient perception.">
+  <meta name="author" content="Memudu Sadia">
+  <link rel="canonical" href="https://memudusadia.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://memudusadia.github.io/">
+  <meta property="og:title" content="Memudu Sadia">
+  <meta property="og:description" content="Event cameras, spiking neural networks and neuromorphic AI, plus data science that turns complex data into decisions.">
+  <meta property="og:image" content="https://memudusadia.github.io/assets/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Memudu Sadia, Data Scientist and Computer Vision Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c2651">
+  <title>Memudu Sadia</title>
+  <link rel="icon" type="image" href="assets/favicon2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700&family=Dancing+Script:wght@700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="noise"></div>
+
+  <header class="nav">
+    <a class="brand" href="#home"><span class="acronym">MS</span><span class="acronym-dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a class="active" href="#home" data-i18n="nav.home">Home</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#career" data-i18n="nav.career">Experience</a>
+      <a href="#research" data-i18n="nav.research">Publications</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#blog" data-i18n="nav.blog">Blog</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Toggle language / Changer de langue"
+        aria-pressed="false">
+        <span class="lang-tag lang-tag-en">EN</span>
+        <span class="lang-switch">
+          <span class="lang-knob"></span>
+        </span>
+        <span class="lang-tag lang-tag-fr">FR</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle day and night mode">☼</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy">
+        <h1><span data-i18n="hero.im">I'm</span><br> <span class="main-name">Memudu Sadia</span><span
+            class="main-dot">.</span></h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Data Scientist &amp; Computer Vision Engineer</p>
+        <p class="intro" data-i18n="hero.intro">I'm a researcher and tool-builder working on <span
+            class="hl hl-teal">computer vision</span> and <span class="hl hl-blue">brain&#8209;inspired AI</span>,
+          designing systems that sense and learn under real hardware constraints, and building the data tools that make
+          that research possible. As a <span class="hl hl-yellow">data scientist</span>, I turn complex data into models
+          and insights that drive real decisions.</p>
+        <div class="hero-socials" aria-label="Social links">
+          <a class="social-icon" href="https://www.linkedin.com/in/memudu-alimatou-sadia-542090194" target="_blank"
+            rel="noreferrer">
+            <i class="fab fa-linkedin fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://github.com/memudusadia" target="_blank" rel="noreferrer">
+            <i class="fab fa-github fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://memudualimatou.medium.com" target="_blank" rel="noreferrer">
+            <i class="fab fa-medium fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://scholar.google.com/citations?user=EBNsSZ8AAAAJ&hl=en" target="_blank"
+            rel="noreferrer">
+            <i class="fab fa-google-scholar fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://orcid.org/0009-0000-2522-819X" target="_blank" rel="me noopener">
+            <i class="fab fa-orcid fa-lg fa-fw"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section light-section">
+      <div class="section-label" data-i18n="about.label">ABOUT</div>
+      <span class="label-bar"></span>
+
+      <div class="about-container">
+        <div class="about-copy reveal">
+          <h2 class="about-greeting" data-i18n="about.greeting">Hello !!</h2>
+          <p class="about-lead" data-i18n="about.p1">I'm <b>Memudu Sadia</b>, though many people know me as <span>Anike
+              Sadia</span>, a name that joins my Yoruba <i>oriki</i> with my first name.</p>
+          <p data-i18n="about.p2">Everything started with my final-year student project, my first computer vision system. Since then, I have always wanted to deepen my knowledge in data science, and later I became interested in building energy-efficient, bio-inspired computer vision applications.</p>
+          <p data-i18n="about.p3">I work across two worlds that feed each other. As a data scientist, I clean, explore
+            and model data until it tells a story someone can act on. As a computer vision engineer and researcher, I
+            build brain-inspired perception systems, using event cameras and spiking neural networks to react in real
+            time on hardware where every milliwatt counts.</p>
+          <p data-i18n="about.p4">Outside of work, you'll find me watching documentaries, reading or exploring new places. For someone who teaches machines to see, photography might not be a coincidence.</p>
+        </div>
+        <figure class="about-photo reveal">
+          <img src="assets/portrait-bw.jpg" width="800" height="1000"
+            alt="Memudu Sadia presenting her research on stage at IEEE AICAS 2026" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section id="career" class="section dark-section">
+      <div class="section-label" data-i18n="career.label">EXPERIENCE</div>
+      <span class="label-bar"></span>
+      <div class="section-heading reveal">
+      </div>
+
+      <div class="xp-list" id="experienceTimeline">
+        <article class="xp-item" style="--delay:0.05s">
+          <div class="xp-logo"><img src="assets/logos/imra.png" alt="IMRA Europe logo"></div>
+          <div class="xp-card">
+            <div class="xp-company">
+              <h4>IMRA Europe</h4>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job1.title">Computer Vision Engineer</h3>
+                <span class="xp-date">2025 – Present</span>
+              </div>
+              <p data-i18n="career.job1.desc">Developed energy-efficient object detection systems using spiking neural
+                networks (SNN) and event cameras.</p>
+              <div class="tags"><span data-i18n="tag.eventCameras">Event Cameras</span><span
+                  data-i18n="tag.objectDetection">Object Detection</span><span
+                  data-i18n="tag.neuromorphic">Neuromorphic</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="xp-item" style="--delay:0.1s">
+          <div class="xp-logo"><img src="assets/logos/slb.svg" alt="SLB logo"></div>
+          <div class="xp-card">
+            <div class="xp-company">
+              <h4>SLB (Schlumberger)</h4>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job2.title">Data Science Intern</h3>
+                <span class="xp-date">Apr 2024 – Oct 2024</span>
+              </div>
+              <p data-i18n="career.job2.desc">Built a deep learning–based time-series autoencoder to detect anomalies
+                and uncover hidden patterns in well-log data.</p>
+              <div class="tags"><span>Python</span><span data-i18n="tag.timeSeries">Time Series</span><span
+                  data-i18n="tag.dataScience">Data Science</span></div>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job3.title">Data Science Intern</h3>
+                <span class="xp-date">Apr 2023 – Aug 2023</span>
+              </div>
+              <p data-i18n="career.job3.desc">Designed an automated pipeline for efficient quality control, validation,
+                and propagation of wellbore data.</p>
+              <div class="tags"><span>Python</span><span data-i18n="tag.timeSeries">Time Series</span><span
+                  data-i18n="tag.dataScience">Data Science</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="xp-item" style="--delay:0.15s">
+          <div class="xp-logo"><img src="assets/logos/deepquestai.png" alt="DeepQuestAI logo"></div>
+          <div class="xp-card">
+            <div class="xp-company">
+              <h4>DeepQuestAI</h4>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job4.title">Junior Computer Vision Engineer</h3>
+                <span class="xp-date">Feb 2022 – Aug 2022</span>
+              </div>
+              <p data-i18n="career.job4.desc">Developed a computer vision algorithm and end-to-end pipeline that
+                improved object recognition accuracy while reducing processing time.</p>
+              <div class="tags"><span>Python</span><span data-i18n="tag.deepLearning">Deep Learning</span><span
+                  data-i18n="tag.computerVision">Computer Vision</span><span>Microsoft Azure</span></div>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job5.title">Computer Vision Intern</h3>
+                <span class="xp-date">Sep 2021 – Feb 2022</span>
+              </div>
+              <p data-i18n="career.job5.desc">Contributed to DeepStack, an open-source AI server, building and testing
+                object detection and face recognition models exposed as REST APIs.</p>
+              <div class="tags"><span>Python</span><span data-i18n="tag.deepLearning">Deep Learning</span><span
+                  data-i18n="tag.computerVision">Computer Vision</span><span>DeepStack</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="xp-item" style="--delay:0.2s">
+          <div class="xp-logo"><img src="assets/logos/data-glacier-crop.png" alt="Data Glacier logo"></div>
+          <div class="xp-card">
+            <div class="xp-company">
+              <h4>Data Glacier</h4>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job6.title">Data Scientist</h3>
+                <span class="xp-date">Jul 2021 – Oct 2021</span>
+              </div>
+              <p data-i18n="career.job6.desc">Built and tested APIs and developed a predictive machine learning model to
+                estimate customers’ likelihood of subscribing to a bank deposit product.</p>
+              <div class="tags"><span data-i18n="tag.dataScience">Data Science</span><span>Python</span><span
+                  data-i18n="tag.predictiveModel">Predictive Model</span><span>EDA</span><span>APIs</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="xp-item" style="--delay:0.25s">
+          <div class="xp-logo"><img src="assets/logos/sparks-crop.png" alt="The Sparks Foundation logo"></div>
+          <div class="xp-card">
+            <div class="xp-company">
+              <h4>The Sparks Foundation</h4>
+            </div>
+            <div class="xp-role">
+              <div class="xp-role-head">
+                <h3 data-i18n="career.job7.title">Data Science Intern</h3>
+                <span class="xp-date">Sep 2020 – Nov 2020</span>
+              </div>
+              <p data-i18n="career.job7.desc">Leveraged analytical methods to uncover business insights, develop
+                actionable recommendations, and translate customers’ needs into clearly defined requirements.</p>
+              <div class="tags"><span>Tableau</span><span>Power BI</span><span>Pandas</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section research-section">
+      <canvas class="event-canvas" id="eventCanvas" aria-hidden="true"></canvas>
+
+      <div class="research-head">
+        <div class="section-label" data-i18n="research.label">RESEARCH ARTICLES</div>
+        <span class="label-bar"></span>
+        <p class="research-focus" data-i18n="research.focus">Energy-efficient AI applications with <strong
+            class="f-event">event cameras</strong>, <strong class="f-snn">spiking neural networks</strong> &amp; <strong
+            class="f-neuro">neuromorphic hardware</strong>.</p>
+      </div>
+
+      <ol class="paper-list">
+        <li class="paper reveal">
+          <div class="paper-main">
+            <div class="paper-meta"><span class="venue-chip">ICONIP</span><span class="venue-full">33rd
+                International Conference on Neural Information Processing</span></div>
+            <h3 class="paper-title"><a href="https://doi.org/10.1007/978-981-92-8230-2_31" target="_blank"
+                rel="noopener noreferrer">Event-based Pedestrian Detection via Motion-aware FiLM in Dynamic
+                Environments</a></h3>
+            <p class="authors"><strong>Alimatou Sadia Memudu</strong>, Pedro Rosa, Yuta Nakano, Jean Martinet</p>
+            <div class="research-links">
+              <a class="doi-link" href="https://doi.org/10.1007/978-981-92-8230-2_31" target="_blank"
+                rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper reveal">
+          <div class="paper-main">
+            <div class="paper-meta"><span class="venue-chip">IEEE AICAS</span><span class="venue-full">8th IEEE
+                International Conference on Artificial Intelligence Circuits and Systems</span></div>
+            <h3 class="paper-title"><a href="https://doi.org/10.1109/AICAS69579.2026.11761979" target="_blank"
+                rel="noopener noreferrer">Energy-Efficient SNN-Based Person Detection with Adaptive Burst
+                Suppression</a></h3>
+            <p class="authors"><strong>Alimatou Sadia Memudu</strong>, Yuta Nakano, Jean Martinet</p>
+            <div class="research-links">
+              <a class="doi-link" href="https://doi.org/10.1109/AICAS69579.2026.11761979" target="_blank"
+                rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper reveal">
+          <div class="paper-main">
+            <div class="paper-meta"><span class="venue-chip">ICANN</span><span class="venue-full">35th
+                International Conference on Artificial Neural Networks</span></div>
+            <h3 class="paper-title"><a href="https://doi.org/10.1007/978-3-032-38401-0_46" target="_blank"
+                rel="noopener noreferrer">MAG-voxel: Motion-Aware Event Representation for Efficient SNN-Based
+                Person Detection</a></h3>
+            <p class="authors"><strong>Alimatou Sadia Memudu</strong>, Yuta Nakano, Jean Martinet</p>
+            <div class="research-links">
+              <a class="doi-link" href="https://doi.org/10.1007/978-3-032-38401-0_46" target="_blank"
+                rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="paper reveal">
+          <div class="paper-main">
+            <div class="paper-meta"><span class="venue-chip">CVPR W</span><span class="venue-full">Event-based
+                Vision Workshop, IEEE/CVF Conference on Computer Vision and Pattern Recognition</span></div>
+            <h3 class="paper-title"><a href="https://doi.org/10.1109/CVPRW67362.2025.00489" target="_blank"
+                rel="noopener noreferrer">Real-Time Pedestrian Detection at the Edge on a Fully Asynchronous
+                Neuromorphic System</a></h3>
+            <p class="authors">Hugo Bulzomi, <strong>Alimatou Sadia Memudu</strong>, Yuta Nakano, Jean Martinet</p>
+            <div class="research-links">
+              <a class="doi-link" href="https://doi.org/10.1109/CVPRW67362.2025.00489" target="_blank"
+                rel="noopener noreferrer">DOI <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-label" data-i18n="projects.label">PROJECTS</div>
+      <span class="label-bar"></span>
+
+      <div class="stack" id="projectStack">
+
+        <article class="stack-item"
+          style="--card: #2a7464; --card-bg: linear-gradient(165deg, #2a7464 0%, #378a78 55%, #5aa592 100%); --card-ink: #ffffff;">
+          <a class="stack-card" href="https://github.com/memudusadia/FACE-MASK-DETECTION-WEB-APP-FLASK-PYTHON"
+            target="_blank" rel="noopener noreferrer">
+            <header class="stack-head">
+              <span data-i18n="projects.card2.kind">Computer Vision</span>
+              <span class="stack-year">2021</span>
+            </header>
+            <div class="stack-title-row">
+              <h3 data-i18n="projects.card2.title">Face Mask Detection System</h3>
+              <span class="stack-arrow" aria-hidden="true">→</span>
+            </div>
+            <div class="stack-panel">
+              <div class="stack-text">
+                <p data-i18n="projects.card2.desc">A Flask web application that checks whether people in an uploaded
+                  image are wearing a face mask correctly, incorrectly, or not at all. Faces are located with an OpenCV
+                  Haar-cascade detector, then each one is classified by a TensorFlow model trained on the MaskedFace-Net
+                  dataset. The result frames every face in a colour that matches its status and counts how many faces
+                  fall into each category. A separate script runs the same detection on live webcam video.</p>
+                <div class="stack-tags"><span>TensorFlow</span><span>Flask</span><span>OpenCV</span></div>
+                <span class="stack-cta"><i class="fab fa-github" aria-hidden="true"></i> <span
+                    data-i18n="projects.link.github">View on GitHub</span></span>
+              </div>
+              <div class="stack-media"><video class="lazy-video" data-src="assets/projects_gifs/face_mask.mp4" muted loop playsinline preload="none" aria-label="Face mask detection demo"></video></div>
+            </div>
+          </a>
+        </article>
+
+        <article class="stack-item"
+          style="--card: #345f94; --card-bg: linear-gradient(165deg, #345f94 0%, #4373ad 55%, #6a92c4 100%); --card-ink: #ffffff;">
+          <a class="stack-card"
+            href="https://github.com/memudusadia/STUDENT-ATTENDANCE-USING-FACIAL-RECOGNITION-SYSTEM-OPENCV"
+            target="_blank" rel="noopener noreferrer">
+            <header class="stack-head">
+              <span data-i18n="projects.card3.kind">Computer Vision</span>
+              <span class="stack-year">2020</span>
+            </header>
+            <div class="stack-title-row">
+              <h3 data-i18n="projects.card3.title">Student Attendance Facial Recognition System</h3>
+              <span class="stack-arrow" aria-hidden="true">→</span>
+            </div>
+            <div class="stack-panel">
+              <div class="stack-text">
+                <p data-i18n="projects.card3.desc">A desktop application with a Tkinter interface that automates class
+                  attendance with face recognition. Each student registers their name and ID, and the system captures 50
+                  face images with an OpenCV Haar-cascade detector to train an LBPH face recognizer. When a registered
+                  student appears in front of the camera, they are recognised, their attendance is saved to a CSV file
+                  and the list is emailed to the lecturer.</p>
+                <div class="stack-tags"><span>Python</span><span>Tkinter</span><span>OpenCV</span></div>
+                <span class="stack-cta"><i class="fab fa-github" aria-hidden="true"></i> <span
+                    data-i18n="projects.link.github">View on GitHub</span></span>
+              </div>
+              <div class="stack-media"><video class="lazy-video" data-src="assets/projects_gifs/attendance.mp4" muted loop playsinline preload="none" aria-label="Student attendance face recognition demo"></video></div>
+            </div>
+          </a>
+        </article>
+
+        <article class="stack-item"
+          style="--card: #2d5f6b; --card-bg: linear-gradient(165deg, #2d5f6b 0%, #3d7884 55%, #5e95a2 100%); --card-ink: #ffffff;">
+          <a class="stack-card" href="https://github.com/memudusadia/INSURANCE-CHARGES-WEB-APPLICATION"
+            target="_blank" rel="noopener noreferrer">
+            <header class="stack-head">
+              <span data-i18n="projects.card4.kind">Data Science</span>
+              <span class="stack-year">2020</span>
+            </header>
+            <div class="stack-title-row">
+              <h3 data-i18n="projects.card4.title">Insurance Charges Web Application</h3>
+              <span class="stack-arrow" aria-hidden="true">→</span>
+            </div>
+            <div class="stack-panel">
+              <div class="stack-text">
+                <p data-i18n="projects.card4.desc">A Flask web application, deployed on Heroku, that estimates a
+                  person's medical insurance charges from their age, sex, BMI, number of children, smoking status and
+                  region. A Random Forest regression model, trained on a public insurance dataset and saved with Pickle,
+                  returns the prediction as soon as the form is submitted. The interface is built from scratch in HTML
+                  and CSS.</p>
+                <div class="stack-tags"><span>Python</span><span>Flask</span><span>Random Forest</span></div>
+                <span class="stack-cta"><i class="fab fa-github" aria-hidden="true"></i> <span
+                    data-i18n="projects.link.github">View on GitHub</span></span>
+              </div>
+              <div class="stack-media"><img src="assets/projects_gifs/insurance.gif"
+                  alt="Insurance charges web app demo" loading="lazy"></div>
+            </div>
+          </a>
+        </article>
+      </div>
+
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-label" data-i18n="skills.label">SKILLS</div>
+      <span class="label-bar"></span>
+      <div class="skills-track reveal">
+        <article class="skill-card sk-vision" tabindex="0">
+          <div class="skill-top">
+            <h3 class="skill-title" data-i18n="skills.cv.title">Computer Vision &amp; Robotics</h3>
+          </div>
+          <div class="skill-preview"><span class="accent" data-i18n="tag.objectDetection">Object Detection</span><span
+              class="accent">OpenCV</span><span>PyTorch</span></div>
+          <div class="skill-reveal">
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.tasks">Tasks</p>
+              <div class="skill-tags"><span class="accent" data-i18n="tag.objectDetection">Object Detection</span><span
+                  class="accent" data-i18n="tag.faceRecognition">Face Recognition</span><span
+                  data-i18n="tag.maskDetection">Mask Detection</span><span data-i18n="tag.videoStreams">Video &amp; IP
+                  Camera Streams</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.libraries">Libraries</p>
+              <div class="skill-tags"><span class="accent">OpenCV</span><span
+                  class="accent">PyTorch</span><span>TensorFlow</span><span>DeepStack</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.robotics">Robotics</p>
+              <div class="skill-tags"><span class="accent">Unitree Go2</span><span class="accent">ROS</span><span
+                  data-i18n="tag.simulation">Simulation</span><span>Intel RealSense D435i (RGB-D)</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="skill-card sk-neuro" tabindex="0">
+          <div class="skill-top">
+            <h3 class="skill-title" data-i18n="skills.neuro.title">Neuro&shy;morphic AI</h3>
+          </div>
+          <div class="skill-preview"><span class="accent" data-i18n="tag.eventCameras">Event Cameras</span><span
+              class="accent">SNN</span><span>SpikingJelly</span></div>
+          <div class="skill-reveal">
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.sensing">Sensing</p>
+              <div class="skill-tags"><span class="accent" data-i18n="tag.eventCameras">Event Cameras</span><span
+                  data-i18n="tag.eventVision">Event-based Vision</span><span class="accent">Prophesee
+                  GenX320</span><span>Prophesee EVK3 (Gen3)</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.models">Models</p>
+              <div class="skill-tags"><span class="accent" data-i18n="tag.snn">Spiking Neural
+                  Networks</span><span>SpikingJelly</span><span data-i18n="tag.async">Asynchronous Processing</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.hardware">Hardware</p>
+              <div class="skill-tags"><span class="accent" data-i18n="tag.neuroHw">Neuromorphic Hardware</span><span
+                  class="accent">SynSense Speck</span><span>AMD Xilinx Kria FPGA</span><span
+                  data-i18n="tag.efficientInference">Energy-efficient Inference</span><span>Edge AI</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="skill-card sk-ml" tabindex="0">
+          <div class="skill-top">
+            <h3 class="skill-title" data-i18n="skills.ml.title">Machine Learning &amp; AI</h3>
+          </div>
+          <div class="skill-preview"><span class="accent" data-i18n="tag.deepLearning">Deep Learning</span><span
+              class="accent">LLMs</span><span>XGBoost</span></div>
+          <div class="skill-reveal">
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.methods">Methods</p>
+              <div class="skill-tags"><span class="accent" data-i18n="tag.ml">Machine Learning</span><span
+                  class="accent" data-i18n="tag.deepLearning">Deep Learning</span><span>Transformers</span><span
+                  data-i18n="tag.llm">Large Language Models (LLMs)</span><span data-i18n="tag.nlp">Natural Language
+                  Processing (NLP)</span><span data-i18n="tag.predictiveModel">Predictive Modelling</span><span
+                  data-i18n="tag.modelOpt">Model Optimization</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.frameworks">Frameworks</p>
+              <div class="skill-tags"><span class="accent">PyTorch</span><span
+                  class="accent">TensorFlow</span><span>XGBoost</span><span>Scikit-learn</span><span>OpenAI API</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="skill-card sk-data" tabindex="0">
+          <div class="skill-top">
+            <h3 class="skill-title" data-i18n="skills.data.title">Data Science &amp; Analytics</h3>
+          </div>
+          <div class="skill-preview"><span class="accent">Python</span><span
+              class="accent">SQL</span><span>Tableau</span></div>
+          <div class="skill-reveal">
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.methods">Methods</p>
+              <div class="skill-tags"><span class="accent" data-i18n="tag.timeSeries">Time Series</span><span
+                  class="accent" data-i18n="tag.anomaly">Anomaly Detection</span><span
+                  data-i18n="tag.autoencoders">Autoencoders</span><span data-i18n="tag.wrangling">Data
+                  Wrangling</span><span data-i18n="tag.dataViz">Data Analysis &amp; Visualization</span><span
+                  data-i18n="tag.scraping">Web Scraping</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.languages">Languages &amp; Libraries</p>
+              <div class="skill-tags"><span class="accent">Python</span><span
+                  class="accent">SQL</span><span>R</span><span>Pandas</span><span>NumPy</span><span>SciPy</span><span>PySpark</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.viz">Visualization</p>
+              <div class="skill-tags"><span>Tableau</span><span>Power BI</span><span>Excel</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="skill-card sk-eng" tabindex="0">
+          <div class="skill-top">
+            <h3 class="skill-title" data-i18n="skills.eng.title">Cloud, MLOps &amp; Tools</h3>
+          </div>
+          <div class="skill-preview"><span class="accent">Azure</span><span
+              class="accent">Docker</span><span>CI/CD</span></div>
+          <div class="skill-reveal">
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.cloud">Cloud &amp; MLOps</p>
+              <div class="skill-tags"><span class="accent">Microsoft Azure</span><span>Azure
+                  DevOps</span><span>Databricks</span><span
+                  class="accent">Docker</span><span>Pulumi</span><span>Heroku</span><span>MLOps</span><span>CI/CD</span><span
+                  data-i18n="tag.deployment">Model Deployment</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.building">Building</p>
+              <div class="skill-tags"><span>Flask</span><span>REST APIs</span><span>Postman</span><span
+                  data-i18n="tag.webDesign">Web Design</span></div>
+            </div>
+            <div class="skill-group">
+              <p class="skill-group-label" data-i18n="skills.g.workflow">Workflow</p>
+              <div class="skill-tags"><span
+                  class="accent">Git</span><span>Linux</span><span>Jupyter</span><span>DBeaver</span><span>Visual
+                  Studio</span><span>VS Code</span><span>PyCharm</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education section hidden for now
+    <section id="education" class="section education-section">
+      <div class="section-label" data-i18n="edu.label">EDUCATION</div>
+      <span class="label-bar"></span>
+      <div class="edu-track">
+        <article class="edu-item">
+          <div class="edu-dot logo-img"><img src="assets/logos/unilorin.png" alt="University of Ilorin logo"></div>
+          <div class="edu-card">
+            <div class="edu-card-logo unilorin"><img src="assets/logos/unilorin.png" alt="University of Ilorin logo">
+            </div>
+            <span class="date">2016 - 2020</span>
+            <h3 data-i18n="edu.item1.degree">B.Sc. Computer Science</h3>
+            <h4>University of Ilorin</h4>
+            <p data-i18n="edu.item1.desc">Undergraduate foundation in computer science, mathematics and statistical
+              thinking.</p>
+          </div>
+        </article>
+        <article class="edu-item">
+          <div class="edu-dot logo-img"><img src="assets/logos/uca-mark.png" alt="Université Côte d'Azur mark"></div>
+          <div class="edu-card">
+            <div class="edu-card-logo uca"><img src="assets/logos/universite-cote-dazur.png"
+                alt="Université Côte d'Azur logo"></div>
+            <span class="date">2020 - 2022</span>
+            <h3 data-i18n="edu.item2.degree">MSc Data Science & Artificial Intelligence</h3>
+            <h4>Université Côte d’Azur</h4>
+            <p data-i18n="edu.item2.desc">Advanced academic training in data science, machine learning and artificial
+              intelligence.</p>
+          </div>
+        </article>
+        <article class="edu-item">
+          <div class="edu-dot logo-img"><img src="assets/logos/uca-mark.png" alt="Université Côte d'Azur mark"></div>
+          <div class="edu-card">
+            <div class="edu-card-logo uca"><img src="assets/logos/universite-cote-dazur.png"
+                alt="Université Côte d'Azur logo"></div>
+            <span class="date">2022 - 2026</span>
+            <h3 data-i18n="edu.item3.degree">PhD Research, EDSTIC</h3>
+            <h4>Université Côte d’Azur</h4>
+            <p data-i18n="edu.item3.desc">Doctoral research in computer vision, neuromorphic computing, spiking neural
+              networks, and
+              energy-efficient AI embedded systems.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    -->
+
+    <section id="blog" class="section blog-section">
+      <div class="blog-head">
+        <div>
+          <div class="section-label" data-i18n="blog.label">BLOG</div>
+          <span class="label-bar"></span>
+        </div>
+        <a class="blog-all" href="https://memudualimatou.medium.com" target="_blank" rel="noopener noreferrer"><i
+            class="fab fa-medium" aria-hidden="true"></i> <span data-i18n="blog.all">All articles on Medium</span>
+          ↗</a>
+      </div>
+
+      <div class="blog-grid">
+        <a class="post reveal"
+          href="https://medium.com/deepquestai/object-detection-with-ip-camera-using-deepstack-abc588880962"
+          target="_blank" rel="noopener noreferrer">
+          <div class="post-media">
+            <div class="post-shot"><img src="assets/img/deepstack1.png" alt="" loading="lazy"></div>
+          </div>
+          <div class="post-body">
+            <span class="post-kicker">Computer Vision</span>
+            <h3 data-i18n="projects.card5.title">Object Detection with IP Camera Using DeepStack</h3>
+            <p data-i18n="projects.card5.desc">A technical tutorial demonstrating an IP-camera workflow with DeepStack
+              and OpenCV to detect objects in camera feeds.</p>
+            <span class="post-read"><span class="post-src"><i class="fab fa-medium" aria-hidden="true"></i>
+                Medium</span><span class="post-arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="post reveal" href="https://medium.com/deepquestai/deepstack-ui-object-detection-with-zero-code-e4e6f1bf8ba4"
+          target="_blank" rel="noopener noreferrer">
+          <div class="post-media">
+            <div class="post-shot"><img src="assets/img/deep.png" alt="" loading="lazy"></div>
+          </div>
+          <div class="post-body">
+            <span class="post-kicker">Computer Vision</span>
+            <h3 data-i18n="projects.card6.title">DeepStack UI — Object detection with zero code</h3>
+            <p data-i18n="projects.card6.desc">A technical tutorial article on how to use DeepStack-UI with zero-code
+              for object detection.</p>
+            <span class="post-read"><span class="post-src"><i class="fab fa-medium" aria-hidden="true"></i>
+                Medium</span><span class="post-arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="post reveal"
+          href="https://medium.com/deepquestai/no-code-ai-automation-with-deepstack-and-node-red-c8ed40fbbe62"
+          target="_blank" rel="noopener noreferrer">
+          <div class="post-media">
+            <div class="post-shot logo"><img src="assets/img/node_deepstack.png" alt="" loading="lazy"></div>
+          </div>
+          <div class="post-body">
+            <span class="post-kicker">Automation</span>
+            <h3 data-i18n="projects.card8.title">No-code AI-detection automation with DeepStack and Node-RED</h3>
+            <p data-i18n="projects.card8.desc">A technical article on how to implement your AI automation process with
+              no code using DeepStack and Node-RED.</p>
+            <span class="post-read"><span class="post-src"><i class="fab fa-medium" aria-hidden="true"></i>
+                Medium</span><span class="post-arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="post reveal"
+          href="https://memudualimatou.medium.com/skorch-hyper-parameter-tuning-with-pytorch-b5af0ba8d45c"
+          target="_blank" rel="noopener noreferrer">
+          <div class="post-media">
+            <div class="post-shot logo"><img src="assets/img/skorch.png" alt="" loading="lazy"></div>
+          </div>
+          <div class="post-body">
+            <span class="post-kicker">Deep Learning</span>
+            <h3 data-i18n="projects.card1.title">Skorch: Hyper-parameter Tuning with PyTorch</h3>
+            <p data-i18n="projects.card1.desc">An easy step-by-step tutorial on fine tuning PyTorch convolutional neural
+              network parameters with Skorch.</p>
+            <span class="post-read"><span class="post-src"><i class="fab fa-medium" aria-hidden="true"></i>
+                Medium</span><span class="post-arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="post reveal" href="https://memudualimatou.medium.com/web-scraping-how-to-extract-a-table-8c979ab40c23"
+          target="_blank" rel="noopener noreferrer">
+          <div class="post-media">
+            <div class="post-shot"><img src="assets/img/web_Scrapping.png" alt="" loading="lazy"></div>
+          </div>
+          <div class="post-body">
+            <span class="post-kicker">Data</span>
+            <h3 data-i18n="projects.card7.title">Web scraping: How to extract a table using Python and Beautiful Soup
+            </h3>
+            <p data-i18n="projects.card7.desc">A technical tutorial article on how to extract meaningful information
+              from a website using BeautifulSoup, Pandas and Requests.</p>
+            <span class="post-read"><span class="post-src"><i class="fab fa-medium" aria-hidden="true"></i>
+                Medium</span><span class="post-arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+        <a class="post reveal"
+          href="https://memudualimatou.medium.com/creating-a-select-tag-on-a-web-application-using-flask-python-fffe6ea0c939"
+          target="_blank" rel="noopener noreferrer">
+          <div class="post-media">
+            <div class="post-shot logo"><img src="assets/img/select_tag.png" alt="" loading="lazy"></div>
+          </div>
+          <div class="post-body">
+            <span class="post-kicker">Web</span>
+            <h3 data-i18n="projects.card9.title">Creating a Select Tag in a Web Application using Flask Python</h3>
+            <p data-i18n="projects.card9.desc">A tutorial on how to insert a select tag in a web application with Flask.
+            </p>
+            <span class="post-read"><span class="post-src"><i class="fab fa-medium" aria-hidden="true"></i>
+                Medium</span><span class="post-arrow" aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-head">
+        <div class="section-label light" data-i18n="contact.label">CONTACT</div>
+        <span class="label-bar light"></span>
+      </div>
+      <div class="contact-copy reveal">
+        <h3 data-i18n="contact.heading" class="contact-header">Let’s turn data and computer vision into something
+          meaningful.</h3>
+        <div class="cv-note">
+          <p data-i18n="contact.cv.short">Need my CV? It’s available on request.</p>
+          <button class="cv-request" type="button" id="cvRequest" data-event="cv_request"
+            data-i18n="contact.cv.button">Request my CV →</button>
+        </div>
+        <div class="hero-socials contact-socials" aria-label="Social links">
+          <a class="social-icon" href="https://www.linkedin.com/in/memudu-alimatou-sadia-542090194" target="_blank"
+            rel="noreferrer">
+            <i class="fab fa-linkedin fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://github.com/memudusadia" target="_blank" rel="noreferrer">
+            <i class="fab fa-github fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://memudualimatou.medium.com" target="_blank" rel="noreferrer">
+            <i class="fab fa-medium fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://scholar.google.com/citations?user=EBNsSZ8AAAAJ&hl=en" target="_blank"
+            rel="noreferrer">
+            <i class="fab fa-google-scholar fa-lg fa-fw"></i>
+          </a>
+          <a class="social-icon" href="https://orcid.org/0009-0000-2522-819X" target="_blank" rel="me noopener">
+            <i class="fab fa-orcid fa-lg fa-fw"></i>
+          </a>
+        </div>
+        <p class="contact-rights">© <span id="year"></span> <span data-i18n="footer.rights">Memudu Sadia. All Rights
+            Reserved</span></p>
+      </div>
+      <form class="contact-form reveal" id="contactForm" action="#" method="POST" novalidate>
+        <label for="cfName" data-i18n="contact.form.name">Name</label>
+        <input id="cfName" name="name" placeholder="Your name" data-i18n-placeholder="contact.form.namePh"
+          autocomplete="name" required>
+        <label for="cfEmail" data-i18n="contact.form.email">Email</label>
+        <input id="cfEmail" name="email" type="email" placeholder="you@example.com"
+          data-i18n-placeholder="contact.form.emailPh" autocomplete="email" required>
+        <label for="cfMessage" data-i18n="contact.form.message">Message</label>
+        <textarea id="cfMessage" name="message" placeholder="How can I help?"
+          data-i18n-placeholder="contact.form.messagePh" rows="6" required></textarea>
+        <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New message from your portfolio">
+        <input type="hidden" name="_template" value="table">
+        <button class="btn primary" type="submit" data-i18n="contact.form.submit">Send message →</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script data-goatcounter="https://memudusadia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
