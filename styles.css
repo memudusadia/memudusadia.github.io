@@ -2001,6 +2001,11 @@ body.dark #home .intro .hl {
     white-space: nowrap;
   }
 
+  html[lang="fr"] #home .hero-subtitle {
+    font-size: min(11px, 2.5vw);
+    letter-spacing: .06em;
+  }
+
   #home .hero-subtitle::after {
     margin-top: 22px;
   }
