@@ -264,7 +264,7 @@ const I18N = {
     "edu.item3.desc": "Doctoral research in computer vision, neuromorphic computing, spiking neural networks, and energy-efficient AI embedded systems.",
     "career.label": "EXPERIENCE",
     "career.job1.title": "Computer Vision Engineer",
-    "career.job1.desc": "Developed energy-efficient object detection systems using spiking neural networks (SNN) and event cameras, now applied to robotics with the Unitree Go2 robot dog.",
+    "career.job1.desc": "Developed energy-efficient object detection systems using spiking neural networks (SNN) and event cameras, now applied to robotics with the Unitree Go2 dog robot.",
     "career.job2.title": "Data Science Intern",
     "career.job2.desc": "Built a deep learning–based time-series autoencoder to detect anomalies and uncover hidden patterns in well-log data.",
     "career.job3.title": "Data Science Intern",
