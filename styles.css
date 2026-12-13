@@ -3213,7 +3213,7 @@ body:not(.dark) .research-links .doi-link {
     transition: max-height .45s ease, opacity .3s ease, margin .3s ease;
   }
 
-  .skills-track .skill-card:is(.open, :hover) .skill-reveal {
+  .skills-track .skill-card.open .skill-reveal {
     max-height: 1200px !important;
     opacity: 1 !important;
     margin-top: 18px !important;
@@ -3224,14 +3224,14 @@ body:not(.dark) .research-links .doi-link {
     display: none !important;
   }
 
-  .skills-track.hinting .skill-card:first-child:not(.open):not(:hover) .skill-reveal {
+  .skills-track.hinting .skill-card:first-child .skill-reveal {
     transition: max-height 1.4s ease, opacity 1.4s ease, margin 1.4s ease;
     -webkit-mask-image: linear-gradient(#000 30%, transparent);
     mask-image: linear-gradient(#000 30%, transparent);
   }
 
-  .skills-track.hinting .skill-card.peek:not(.open):not(:hover) .skill-reveal {
-    max-height: 64px !important;
+  .skills-track.hinting .skill-card.peek .skill-reveal {
+    max-height: 72px !important;
     opacity: .8 !important;
     margin-top: 16px !important;
   }
@@ -3240,6 +3240,15 @@ body:not(.dark) .research-links .doi-link {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 900px) and (hover: hover) {
+  .skills-track .skill-card:hover .skill-reveal {
+    max-height: 1200px !important;
+    opacity: 1 !important;
+    margin-top: 18px !important;
+    gap: 20px;
   }
 }
 

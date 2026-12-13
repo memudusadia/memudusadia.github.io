@@ -553,33 +553,43 @@ langToggle.addEventListener("click", () => { currentLang = currentLang === "en" 
   check();
 })();
 
-/* skills: on phones / touch screens, tap a card to open it (one at a time) */
+/* skills: on phones / touch screens, tap a card to open it (one at a time).
+   Until the first tap, the first card keeps half-opening to show it can be opened. */
 (() => {
   const mq = window.matchMedia("(max-width: 900px), (hover: none)");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const track = document.querySelector("#skills .skills-track");
   const cards = [...document.querySelectorAll("#skills .skill-card")];
+  const first = cards[0];
+  if (!track || !first) return;
+  let timer = null, onScreen = false, mouseInside = false, tapped = false;
+
+  function updateHint() {
+    const on = mq.matches && !reduce.matches && onScreen && !mouseInside && !tapped;
+    track.classList.toggle("hinting", on);
+    if (on && !timer) {
+      first.classList.add("peek");
+      timer = setInterval(() => first.classList.toggle("peek"), 1600);
+    } else if (!on) {
+      clearInterval(timer); timer = null;
+      first.classList.remove("peek");
+    }
+  }
+
   cards.forEach((card) => {
-    card.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") stopHint(); });
     card.addEventListener("click", () => {
       if (!mq.matches) return;
       const wasOpen = card.classList.contains("open");
       cards.forEach((c) => c.classList.remove("open"));
       if (!wasOpen) card.classList.add("open");
-      stopHint();
+      tapped = true;
+      updateHint();
     });
   });
-
-  // until the first tap, the first card keeps half-opening to show it can be opened
-  const track = document.querySelector("#skills .skills-track"), first = cards[0];
-  let timer = null;
-  const stopHint = () => { clearInterval(timer); timer = null; track.classList.remove("hinting"); first.classList.remove("peek"); };
-  if (!first || !mq.matches || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  track.classList.add("hinting");
-  const io = new IntersectionObserver(([e]) => {
-    if (!track.classList.contains("hinting")) return io.disconnect();
-    if (e.isIntersecting && !timer) timer = setInterval(() => first.classList.toggle("peek"), 1800);
-    else if (!e.isIntersecting) { clearInterval(timer); timer = null; first.classList.remove("peek"); }
-  });
-  io.observe(track);
+  track.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") { mouseInside = true; updateHint(); } });
+  track.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") { mouseInside = false; updateHint(); } });
+  new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; updateHint(); }).observe(track);
+  mq.addEventListener("change", updateHint);
 })();
 
 /* project demo videos: load only when near the screen, play while visible */
