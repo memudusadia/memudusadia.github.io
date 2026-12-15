@@ -458,7 +458,7 @@ const I18N = {
     "tag.computerVision": "Vision par ordinateur",
     "tag.predictiveModel": "Modèle prédictif",
     "contact.label": "CONTACT",
-    "contact.heading": "Construisons quelque chose de significatif grâce aux données et à la vision par ordinateur.",
+    "contact.heading": "Donnons du sens aux données et aux images.",
     "contact.note": "Remplacez l'adresse e-mail ci-dessous par les coordonnées professionnelles définitives avant la mise en ligne.",
     "contact.cta": "Démarrer une conversation →",
     "contact.form.name": "Nom",
