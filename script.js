@@ -464,7 +464,7 @@ const I18N = {
     "contact.form.name": "Nom",
     "contact.form.email": "E-mail",
     "contact.form.message": "Message",
-    "contact.form.submit": "Envoyer le message →",
+    "contact.form.submit": "Envoyer le message",
     "contact.form.sending": "Envoi en cours…",
     "contact.form.sent": "Merci ! Votre message a bien été envoyé. Je vous répondrai rapidement.",
     "contact.form.error": "Désolée, le message n'a pas pu être envoyé. Réessayez dans un instant, ou contactez-moi sur LinkedIn.",
