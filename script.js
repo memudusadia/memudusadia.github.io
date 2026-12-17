@@ -96,6 +96,10 @@ setStackTops();
     oy = H * 0.45;
   }
 
+  function dot(x, y, r) {
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+  }
+
   function spawn(now) {
     const a = Math.random() * Math.PI * 2;
     const reach = Math.min(W, H * 1.6) / 1100;       // scale the spread to the section size
@@ -139,7 +143,7 @@ setStackTops();
       p.x += p.vx * dt; p.y += p.vy * dt;
       const alpha = age < .08 ? age / .08 : 1 - (age - .08) / .92;
       ctx.fillStyle = `rgba(${p.on ? ON : OFF},${(alpha * .55).toFixed(3)})`;
-      ctx.fillRect(p.x - p.s / 2, p.y - p.s / 2, p.s, p.s);
+      dot(p.x, p.y, p.s / 2);
       pts[alive++] = p;
     }
     pts.length = alive;
@@ -151,7 +155,7 @@ setStackTops();
     for (let k = 0; k < 900; k++) {
       const a = Math.random() * Math.PI * 2, r = Math.random() ** 1.8 * Math.min(W, H) * .55;
       ctx.fillStyle = `rgba(${Math.random() < .5 ? ON : OFF},${.2 + Math.random() * .5})`;
-      ctx.fillRect(ox + Math.cos(a) * r, oy + Math.sin(a) * r, 3.1, 3.1);
+      dot(ox + Math.cos(a) * r, oy + Math.sin(a) * r, 1.6);
     }
   }
 
